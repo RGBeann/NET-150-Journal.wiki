@@ -2,7 +2,7 @@ In this lab, we used Wireshark to manage traffic between our VMs and local and o
 
 arp -a: used to find MAC address. Use ipconfig to find the MAC address of the default gateway and compare that IP to the corresponding MAC address after running arp -a. 
 
-No technical issues were encountered; however, when I pinged the outside web server, I found no IPv4 address connected. 
+I couldn't find the IPv4 address at first, then I realized I was just blind, and it was in front of me the whole time. 
 
 
 
