@@ -1,0 +1,1 @@
+In this lab, we used Cisco Packet Tracer to connect networks made of multiple subnets together and make them communicate. We used the rip and version 2 commands to make them communicate. We also mapped out the subnets before building the networks.
